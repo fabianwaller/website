@@ -1,8 +1,8 @@
 module.exports = {
   ci: {
     collect: {
-      url: ["http://127.0.0.1:3000/"],
-      startServerCommand: "pnpm start --hostname 127.0.0.1 --port 3000",
+      url: ["http://localhost:3000/"],
+      startServerCommand: "pnpm start --hostname localhost --port 3000",
       startServerReadyPattern: "Ready in",
     },
     upload: {
