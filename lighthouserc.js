@@ -1,11 +1,13 @@
 module.exports = {
   ci: {
     collect: {
-      url: ["http://localhost:3000/"],
-      startServerCommand: "npm run start",
+      url: ["http://127.0.0.1:3000/"],
+      startServerCommand: "pnpm start --hostname 127.0.0.1 --port 3000",
+      startServerReadyPattern: "Ready in",
     },
     upload: {
-      target: "temporary-public-storage",
+      target: "filesystem",
+      outputDir: "./lhci_reports",
     },
   },
 };
