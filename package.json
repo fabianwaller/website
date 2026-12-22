@@ -2,7 +2,7 @@
   "name": "personal-website",
   "version": "1.0.0",
   "private": true,
-  "packageManager": "pnpm@12.9.1",
+  "packageManager": "pnpm@12.30.1",
   "scripts": {
     "search:index": "ts-node --transpile-only --project tsconfig.scripts.json scripts/build-command-search-index.ts",
     "predev": "pnpm run search:index",
