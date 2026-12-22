@@ -4,8 +4,11 @@ overrides:
   'jsdom>ws': 8.23.0
   brace-expansion@>=4.0.0 <5.0.12: ^5.0.12
   js-yaml@>=4.0.0 <4.3.2: ^4.3.2
-  '@tailwindcss/typography>postcss-selector-parser': 6.1.5
+  '@tailwindcss/typography>postcss-selector-parser': 6.1.6
   # Upgrade the coverage helper first; its old glob 7 API cannot use glob 14.
   'babel-plugin-istanbul>test-exclude@<8.0.0': 8.0.0
   'glob@>=10.0.0 <14.0.9': 14.0.9
   'minimatch@>=7.0.0 <11.0.13': 11.0.13
+  'hast-util-from-html@<2.1.0': 2.1.0
+  'parse5@>=7.0.0 <8.1.1': 8.1.1
+  'typescript-telegram-bot-api>axios@>=1.7.6 <1.22.0': 1.22.0
