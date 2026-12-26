@@ -11,4 +11,4 @@ overrides:
   'minimatch@>=7.0.0 <11.0.13': 11.0.13
   'hast-util-from-html@<2.1.0': 2.1.0
   'parse5@>=7.0.0 <8.1.1': 8.1.1
-  'typescript-telegram-bot-api>axios@>=1.7.6 <1.22.0': 1.22.0
+  'typescript-telegram-bot-api>axios@>=1.7.6 <1.23.0': 1.23.0
